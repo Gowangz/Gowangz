@@ -105,7 +105,7 @@
 ## 🕒 Recent Activity
 
 <!--START_SECTION:activity-->
-- **Starred a repository** in [n8n-io/n8n](https://github.com/n8n-io/n8n) · 20 Nov 2026
+- Building quietly — new automation experiments will appear here soon.
 <!--END_SECTION:activity-->
 
 ---
